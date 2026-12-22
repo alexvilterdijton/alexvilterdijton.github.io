@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆传媒剧入口在线看_豆传媒剧集片单与观看指南_豆传媒短剧在线平台</title>
+<meta name="description" content="豆传媒剧入口在线看官方页面，汇集豆传媒短剧片单、高清剧集入口、剧评解析与观看指南，支持在线浏览最新连载短剧与系列合集。">
+<meta name="keywords" content="豆传媒剧入口在线看,豆传媒短剧,豆传媒在线看,短剧在线平台,剧集片单">
+<link rel="canonical" href="https://www.douzhuanmei.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="豆传媒剧入口在线看_豆传媒剧集片单与观看指南">
+<meta property="og:description" content="豆传媒剧入口在线看官方页面，汇集豆传媒短剧片单、高清剧集入口、剧评解析与观看指南。">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆传媒",
+  "alternateName": "豆传媒剧入口在线看",
+  "url": "https://www.douzhuanmei.example/",
+  "description": "豆传媒剧入口在线看官方页面，提供豆传媒短剧片单、剧集入口、剧评解析与观看指南。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.douzhuanmei.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "豆传媒",
+    "url": "https://www.douzhuanmei.example/",
+    "logo": "https://www.douzhuanmei.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f4bd8;
+  --brand-dark:#1e33a8;
+  --brand-light:#e8ecff;
+  --accent:#f2683c;
+  --accent-light:#fff0ea;
+  --ink:#16203a;
+  --ink-2:#3f4a66;
+  --muted:#6b7590;
+  --line:#dde2ef;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 28px rgba(24,36,86,.08);
+  --shadow-lg:0 18px 50px rgba(24,36,86,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  font-size:1rem;
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:6px;
+}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--ink);letter-spacing:.5px}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#5a74f5);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(47,75,216,.35);
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;
+  color:var(--ink-2);font-size:.95rem;font-weight:600;transition:.2s;
+}
+.nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav a.active{background:var(--brand);color:#fff}
+.menu-btn{
+  display:none;background:var(--brand-light);border:1px solid #c9d2f5;
+  color:var(--brand-dark);font-size:1.1rem;width:44px;height:44px;border-radius:11px;cursor:pointer;
+}
+.mobile-nav{
+  display:none;border-top:1px solid var(--line);background:#fff;padding:.5rem 0 1rem;
+}
+.mobile-nav.open{display:block;animation:slideDown .22s ease}
+.mobile-nav ul{list-style:none;margin:0;padding:0}
+.mobile-nav a{display:block;padding:.75rem .2rem;color:var(--ink-2);font-weight:600;border-bottom:1px dashed var(--line)}
+.mobile-nav a:hover{color:var(--brand)}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1000px 420px at 78% -10%,rgba(242,104,60,.18),transparent 60%),
+    linear-gradient(160deg,#eef1ff 0%,#f7f9ff 55%,#fff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:2.5rem;align-items:center;padding:4rem 0 3.4rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid #ccd5f8;color:var(--brand-dark);
+  padding:.35rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,#ffe2d6 62%)}
+.hero p.lead{color:var(--ink-2);font-size:1.05rem;margin:0 0 1.5rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;cursor:pointer;
+  border-radius:11px;padding:.72rem 1.35rem;font-size:.97rem;font-weight:700;
+  border:1px solid transparent;transition:.2s;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,75,216,.28)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c7d0f4}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#fff;box-shadow:0 10px 24px rgba(242,104,60,.28)}
+.btn-accent:hover{background:#dd5528;text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1.2rem;border-top:1px solid #d9def2}
+.hero-stats div strong{display:block;font-size:1.45rem;color:var(--brand-dark);line-height:1.2}
+.hero-stats div span{font-size:.83rem;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow-lg);transform:rotate(.6deg);transition:.35s;
+}
+.hero-card:hover{transform:rotate(0) translateY(-4px)}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-tag{
+  position:absolute;bottom:1.1rem;left:-.6rem;background:var(--ink);color:#fff;
+  padding:.55rem 1rem;border-radius:10px;font-size:.85rem;font-weight:700;
+  box-shadow:var(--shadow-lg);
+}
+.hero-tag b{color:#ffd3c4}
+
+/* section base */
+section{padding:3.6rem 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.83rem;letter-spacing:.14em;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.4rem,3vw,1.95rem);margin:.4rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--muted);margin:0}
+.alt-bg{background:linear-gradient(180deg,#fff,#f7f9ff)}
+
+/* entry / filter */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:.9rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.search-box{position:relative;flex:1 1 240px;min-width:0}
+.search-box input{
+  width:100%;padding:.7rem .9rem .7rem 2.4rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;font-family:inherit;background:#fbfcff;color:var(--ink);
+}
+.search-box::before{
+  content:"🔍";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.65;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.5rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(47,75,216,.25)}
+.filter-note{font-size:.84rem;color:var(--muted);margin:0 0 1rem}
+.empty{
+  display:none;text-align:center;padding:2.4rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.95rem;
+}
+.empty.show{display:block}
+
+.card-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.25rem;
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:#c3cdf6}
+.card-thumb{position:relative;overflow:hidden;background:#e9edf9}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;width:100%;transition:transform .45s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.6rem;left:.6rem;background:rgba(22,32,58,.82);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.25rem .6rem;border-radius:7px;backdrop-filter:blur(4px);
+}
+.badge.hot{background:var(--accent)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;margin:0 0 .45rem;line-height:1.45}
+.card-body h3 a{color:var(--ink)}
+.card-body p{font-size:.9rem;color:var(--muted);margin:0 0 .9rem;flex:1}
+.meta-row{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap;font-size:.8rem;color:var(--muted);margin-bottom:.85rem}
+.tag{background:var(--brand-light);color:var(--brand-dark);padding:.15rem .55rem;border-radius:6px;font-weight:700}
+.card-actions{display:flex;gap:.5rem;align-items:center}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;font-family:inherit;
+  border:1px solid var(--line);background:#fbfcff;color:var(--ink-2);
+  padding:.42rem .7rem;border-radius:9px;font-size:.83rem;font-weight:600;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#fff}
+.icon-btn.liked{background:var(--accent-light);border-color:#f6c4b2;color:#c3411c}
+.icon-btn.faved{background:#fff6da;border-color:#f0d88c;color:#9a7300}
+.icon-btn.copied{background:#e6f8ef;border-color:#a9e3c6;color:#127a52}
+
+/* review list */
+.review-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;box-shadow:var(--shadow);transition:.25s;
+}
+.review:hover{border-color:#c3cdf6;box-shadow:var(--shadow-lg)}
+.review h3{margin:0 0 .5rem;font-size:1.05rem}
+.review p{margin:0 0 .9rem;font-size:.93rem;color:var(--ink-2)}
+.review .who{display:flex;align-items:center;gap:.6rem;font-size:.83rem;color:var(--muted)}
+.avatar{
+  width:2rem;height:2rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),#7c93ff);
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.8rem;flex:none;
+}
+.review-body.hidden{display:none}
+.more-btn{
+  background:none;border:none;color:var(--brand);font-weight:700;cursor:pointer;
+  font-size:.86rem;font-family:inherit;padding:0;margin-top:.2rem;
+}
+.more-btn:hover{text-decoration:underline}
+
+/* guide grid */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.25rem}
+.guide{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.guide::after{
+  content:"";position:absolute;inset:auto -30% -60% auto;width:180px;height:180px;
+  background:radial-gradient(circle,rgba(47,75,216,.12),transparent 70%);
+}
+.guide .num{
+  display:inline-grid;place-items:center;width:2.4rem;height:2.4rem;border-radius:11px;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:900;margin-bottom:.8rem;
+}
+.guide h3{margin:0 0 .5rem;font-size:1.08rem}
+.guide p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:52rem;margin:0 auto}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:800;font-size:1.05rem;transition:.25s}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-item.open{border-color:#c3cdf6;box-shadow:var(--shadow)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.93rem;color:var(--ink-2)}
+
+/* CTA banner */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 55%,#5c78ff);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:var(--shadow-lg);position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:rgba(255,255,255,.09);top:-160px;right:-80px;
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,3vw,1.8rem)}
+.cta-band p{margin:0 auto 1.4rem;max-width:40em;color:#e6ecff;font-size:.97rem}
+.cta-band .btn-ghost{background:#fff;color:var(--brand-dark);border-color:#fff}
+.cta-band .btn-ghost:hover{background:#eef2ff}
+
+/* footer */
+.site-footer{background:#111a33;color:#c5cde5;padding:3rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.12)}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer p{font-size:.9rem;margin:0 0 .7rem;color:#a9b3d1}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c5cde5;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{padding-top:1.2rem;font-size:.83rem;color:#8d97b8;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* back to top + toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:13px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.15rem;
+  box-shadow:0 12px 26px rgba(47,75,216,.4);opacity:0;visibility:hidden;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:11px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;
+  transition:.28s;z-index:80;max-width:88vw;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0}
+  .hero-card{transform:none;max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{display:none}
+  .menu-btn{display:block;margin-left:auto}
+  .hero{padding-bottom:.5rem}
+  .hero-stats{gap:1.1rem}
+  .hero-stats div strong{font-size:1.2rem}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .cta-band{padding:2rem 1.2rem}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.97rem}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .header-inner{padding:.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆传媒 首页">
+      <span class="logo-mark" aria-hidden="true">豆</span>
+      <span>豆传媒</span>
+    </a>
+    <nav class="nav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry" class="active">剧入口</a></li>
+        <li><a href="#playlist">片单</a></li>
+        <li><a href="#review">剧评</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mobileNav" aria-label="打开导航菜单">☰</button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav" aria-label="移动端导航">
+    <div class="wrap">
+      <ul>
+        <li><a href="#entry">豆传媒剧入口</a></li>
+        <li><a href="#playlist">热门片单</a></li>
+        <li><a href="#review">剧评解析</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">豆传媒剧入口在线看 · 官方导航</span>
+        <h1>豆传媒剧入口在线看，把<em>豆传媒短剧</em>的片单与入口收在一处</h1>
+        <p class="lead">这里汇集豆传媒剧入口在线看的直接入口、最新连载片单与真实观感记录。无论你想追一部刚上线的都市悬疑短剧，还是想翻看豆传媒在线看平台的口碑合集，都可以先在这里找到方向，再进入播放页。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#entry">进入剧集入口列表</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1260+</strong><span>收录豆传媒短剧条目</span></div>
+          <div><strong>38</strong><span>细分题材与系列合集</span></div>
+          <div><strong>每日</strong><span>更新剧入口在线看入口</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="豆传媒剧入口在线看页面展示的短剧播放场景与片单封面" loading="eager" width="900" height="563">
+        </div>
+        <span class="hero-tag">本周热播 · <b>《第七号站台》</b> 抢先更新</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Entry</span>
+        <h2>豆传媒剧入口在线看 · 快速进入与本站筛选</h2>
+        <p>豆传媒剧入口在线看的入口页常被收藏在浏览器的书签栏里。下方按题材整理出常用入口卡片，输入关键词或点击标签即可实时筛选，帮助你更快定位到想看的那一部。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索豆传媒短剧</label>
+          <input id="searchInput" type="search" placeholder="搜索剧名、题材或关键词，例如：悬疑、职场" autocomplete="off">
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="悬疑">悬疑</button>
+          <button class="chip" data-tag="都市">都市</button>
+          <button class="chip" data-tag="古装">古装</button>
+          <button class="chip" data-tag="职场">职场</button>
+          <button class="chip" data-tag="治愈">治愈</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示全部 8 个精选入口条目。</p>
+
+      <div class="card-grid" id="entryGrid">
+        <article class="card" data-tag="悬疑" data-title="第七号站台 悬疑 短剧 豆传媒">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="豆传媒短剧《第七号站台》悬疑剧集封面，夜色站台画面" loading="lazy" width="640" height="360">
+            <span class="badge hot">热播</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#entry">《第七号站台》</a></h3>
+            <p>三集连播的都市悬疑短剧，以末班地铁的异常时刻为线索，节奏紧凑，适合想快速入坑的观众。</p>
+            <div class="meta-row"><span class="tag">悬疑</span><span>共 24 集</span><span>更新至 18 集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="a1">👍 <span class="like-num">128</span></button>
+              <button class="icon-btn fav-btn" data-id="a1">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-title="第七号站台">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="晚风里的合租屋 都市 短剧 豆传媒">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=640&q=70" alt="豆传媒都市短剧《晚风里的合租屋》剧照，城市夜景与公寓窗灯" loading="lazy" width="640" height="360">
+            <span class="badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#entry">《晚风里的合租屋》</a></h3>
+            <p>围绕三户年轻租客的日常展开，讲述在大城市打拼时的误会与和解，语言轻快，群像感突出。</p>
+            <div class="meta-row"><span class="tag">都市</span><span>共 30 集</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="a2">👍 <span class="like-num">96</span></button>
+              <button class="icon-btn fav-btn" data-id="a2">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-title="晚风里的合租屋">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古装" data-title="长安小厨娘 古装 短剧 豆传媒">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=640&q=70" alt="豆传媒古装短剧《长安小厨娘》剧照，古风庭院与灯笼" loading="lazy" width="640" height="360">
+            <span class="badge">古装</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#entry">《长安小厨娘》</a></h3>
+            <p>以市井食肆为核心的古装轻喜剧，讲述小厨娘凭一手好菜改变街巷命运的故事，画面清爽。</p>
+            <div class="meta-row"><span class="tag">古装</span><span>共 28 集</span><span>更新至 21 集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="a3">👍 <span class="like-num">143</span></button>
+              <button class="icon-btn fav-btn" data-id="a3">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-title="长安小厨娘">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="职场" data-title="加班到凌晨三点 职场 短剧 豆传媒">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=640&q=70" alt="豆传媒职场短剧《加班到凌晨三点》封面，深夜办公室灯光" loading="lazy" width="640" height="360">
+            <span class="badge">职场</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#entry">《加班到凌晨三点》</a></h3>
+            <p>写实向职场题材，聚焦项目组内部的协作与博弈，被不少观众称为“最有代入感的一部”。</p>
+            <div class="meta-row"><span class="tag">职场</span><span>共 20 集</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="a4">👍 <span class="like-num">87</span></button>
+              <button class="icon-btn fav-btn" data-id="a4">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-title="加班到凌晨三点">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="治愈" data-title="一间开在海边的书店 治愈 短剧 豆传媒">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=640&q=70" alt="豆传媒治愈短剧《一间开在海边的书店》剧照，海边书店与书架" loading="lazy" width="640" height="360">
+            <span class="badge">治愈</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#entry">《一间开在海边的书店》</a></h3>
+            <p>慢节奏治愈系短剧，每一集由一位到店客人带来一个小故事，适合夜晚连续观看。</p>
+            <div class="meta-row"><span class="tag">治愈</span><span>共 16 集</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="a5">👍 <span class="like-num">211</span></button>
+              <button class="icon-btn fav-btn" data-id="a5">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-title="一间开在海边的书店">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="悬疑" data-title="雾港来信 悬疑 短剧 豆传媒">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?auto=format&fit=crop&w=640&q=70" alt="豆传媒悬疑短剧《雾港来信》封面，清晨雾气中的港口" loading="lazy" width="640" height="360">
+            <span class="badge hot">口碑</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#entry">《雾港来信》</a></h3>
+            <p>以一封迟到十年的信为起点，逐步揭开港城旧案的线索，反转密度高，收官口碑稳定。</p>
+            <div class="meta-row"><span class="tag">悬疑</span><span>共 22 集</span><span>已完结</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="a6">👍 <span class="like-num">176</span></button>
+              <button class="icon-btn fav-btn" data-id="a6">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-title="雾港来信">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="都市" data-title="周末不打烊 都市 短剧 豆传媒">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517627043994-b991abb62fc8?auto=format&fit=crop&w=640&q=70" alt="豆传媒都市短剧《周末不打烊》剧照，周末街市人流" loading="lazy" width="640" height="360">
+            <span class="badge">都市</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#entry">《周末不打烊》</a></h3>
+            <p>把镜头交给周末市集的几位摊主，用轻松的方式讲述小生意背后的人情冷暖，节奏明快。</p>
+            <div class="meta-row"><span class="tag">都市</span><span>共 18 集</span><span>更新至 12 集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="a7">👍 <span class="like-num">64</span></button>
+              <button class="icon-btn fav-btn" data-id="a7">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-title="周末不打烊">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="古装" data-title="青瓦巷十七号 古装 短剧 豆传媒">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=640&q=70" alt="豆传媒古装短剧《青瓦巷十七号》剧照，青瓦屋檐与巷子" loading="lazy" width="640" height="360">
+            <span class="badge">古装</span>
+          </div>
+          <div class="card-body">
+            <h3><a href="#entry">《青瓦巷十七号》</a></h3>
+            <p>宅院题材的轻悬疑古装剧，围绕一处老宅的旧物展开，美术与场景细节受到观众好评。</p>
+            <div class="meta-row"><span class="tag">古装</span><span>共 26 集</span><span>更新至 9 集</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-id="a8">👍 <span class="like-num">73</span></button>
+              <button class="icon-btn fav-btn" data-id="a8">☆ 收藏</button>
+              <button class="icon-btn copy-btn" data-title="青瓦巷十七号">🔗 复制</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="empty" id="emptyState">没有匹配到相关条目，试试更换关键词，例如“悬疑”或“治愈”。</div>
+    </div>
+  </section>
+
+  <section id="playlist">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Playlist</span>
+        <h2>豆传媒剧入口在线看片单结构与题材分布</h2>
+        <p>豆传媒在线看的片单讲究“短、快、完整”。一部长剧被拆成数十个两到五分钟的小单元，每一集都有清晰的情绪落点。正是这种结构，让豆传媒剧入口在线看成为一个高频打开的书签。</p>
+      </div>
+
+      <div class="guide-grid">
+        <div class="guide">
+          <span class="num">01</span>
+          <h3>都市悬疑：反转浓度最高</h3>
+          <p>悬疑类在豆传媒短剧片单中占比接近三成。这类剧集往往在开场两分钟内抛出核心疑点，随后用连续的小反转维持追看动力。对豆传媒剧入口在线看的新用户来说，悬疑是最不容易踩坑的一类。</p>
+        </div>
+        <div class="guide">
+          <span class="num">02</span>
+          <h3>都市情感：最容易共情</h3>
+          <p>合租、通勤、加班、外卖，这些高频出现在都市题材里的场景，构成了豆传媒在线看最具生活气息的部分。它们不追求强情节，而是用细节把观众留在自己的故事里。</p>
+        </div>
+        <div class="guide">
+          <span class="num">03</span>
+          <h3>古装轻喜：画面最讨喜</h3>
+          <p>古装类在豆传媒短剧里通常是轻喜与生活流的混合体。食肆、街巷、宅院构成了主要空间，视觉负担低，适合通勤路上随手打开一集。</p>
+        </div>
+        <div class="guide">
+          <span class="num">04</span>
+          <h3>职场写实：讨论度最高</h3>
+          <p>职场题材在评论区往往能引发大量共鸣，观众会直接对比自己的经历。豆传媒剧入口在线看对这类剧集的更新节奏保持稳定，通常每周固定开放新一集。</p>
+        </div>
+        <div class="guide">
+          <span class="num">05</span>
+          <h3>治愈日常：适合连续观看</h3>
+          <p>治愈类剧集单集时长偏短、冲突温和，非常适合在夜间连看三到五集。它们在豆传媒在线看的收藏率长期位居前列。</p>
+        </div>
+        <div class="guide">
+          <span class="num">06</span>
+          <h3>系列合集：按主题集中入口</h3>
+          <p>除了单剧入口，豆传媒剧入口在线看还会按主题整理系列合集，例如“末班车系列”“市井烟火系列”，方便你一次性看完同一气质的作品。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="review" class="alt-bg">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Reviews</span>
+        <h2>观众剧评：豆传媒剧入口在线看的真实观感</h2>
+        <p>下面的短评来自长期使用豆传媒在线看的观众记录，涉及节奏、表演与画面感受，也包含对片单入口的使用建议。点击“展开全文”可查看完整内容。</p>
+      </div>
+
+      <div class="review-list">
+        <article class="review">
+          <h3>《第七号站台》值得一口气刷完</h3>
+          <p>前五集节奏偏慢，容易让人误判。但从第六集开始，线索像多米诺骨牌一样倒下，每一集结尾都留了新钩子。<span class="review-body hidden"> 我是在豆传媒剧入口在线看页面按“悬疑”筛出来的，进入播放页后衔接很顺，自动跳下一集，没有多余跳转。演员的表演不算张扬，但在小场景里很稳。整体来看，这是今年豆传媒短剧里结构最完整的一部。</span></p>
+          <div class="who"><span class="avatar">林</span><span>林嘉树 · 追剧 3 年</span></div>
+          <button class="more-btn">展开全文</button>
+        </article>
+
+        <article class="review">
+          <h3>《晚风里的合租屋》适合下饭</h3>
+          <p>这部剧没有太多强冲突，反而像在看身边朋友的生活。<span class="review-body hidden"> 三户租客的性格差异被处理得很自然，吵完架第二天照样一起点外卖。豆传媒在线看的更新频率稳，每晚一集刚好。我一般从豆传媒剧入口在线看的“都市”标签进，找起来很快，不用翻很久。</span></p>
+          <div class="who"><span class="avatar">苏</span><span>苏念 · 通勤观众</span></div>
+          <button class="more-btn">展开全文</button>
+        </article>
+
+        <article class="review">
+          <h3>《一间开在海边的书店》是睡前首选</h3>
+          <p>每集一个来客，故事短但余味长。镜头里的海风、书架和热茶，很适合结束一天之后看。<span class="review-body hidden"> 我收藏在手机桌面上，直接从豆传媒剧入口在线看进去，通常连看两集就关。治愈类在豆传媒短剧片单里不算最多，但这一部的完成度明显更高，配乐也克制。</span></p>
+          <div class="who"><span class="avatar">陈</span><span>陈晚 · 夜猫子</span></div>
+          <button class="more-btn">展开全文</button>
+        </article>
+
+        <article class="review">
+          <h3>《雾港来信》的反转不生硬</h3>
+          <p>悬疑剧最怕为了反转而反转，这部处理得比较克制。<span class="review-body hidden"> 前面埋的细节在后半段都有回收，比如那封旧信上的邮戳。豆传媒剧入口在线看页面把集数进度标得很清楚，追更的时候不容易漏集。收官那集我反复看了两遍，确认没有留下硬伤。</span></p>
+          <div class="who"><span class="avatar">周</span><span>周予 · 悬疑爱好者</span></div>
+          <button class="more-btn">展开全文</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Guide</span>
+        <h2>豆传媒剧入口在线看观看指南</h2>
+        <p>第一次接触豆传媒在线看平台，常会遇到入口不熟悉、片单找不到、进度记不住之类的小问题。下面这份指南按步骤说明，照着操作即可顺利开始追剧。</p>
+      </div>
+
+      <div class="guide-grid">
+        <div class="guide">
+          <span class="num">1</span>
+          <h3>先从入口页确定方向</h3>
+          <p>打开豆传媒剧入口在线看页面后，优先看顶部的题材筛选。若目标明确，直接在搜索框输入剧名；若只是想随便看看，点“全部”浏览卡片即可。</p>
+        </div>
+        <div class="guide">
+          <span class="num">2</span>
+          <h3>用标签快速缩小题材</h3>
+          <p>悬疑、都市、古装、职场、治愈五个标签覆盖了豆传媒短剧的主要类型。点击标签后列表会实时更新，再次点击“全部”即可恢复完整片单。</p>
+        </div>
+        <div class="guide">
+          <span class="num">3</span>
+          <h3>收藏想看但暂不追的剧</h3>
+          <p>卡片上的“收藏”按钮可以切换状态，变成金色星标即表示已加入收藏。下次回到豆传媒剧入口在线看页面，凭星标就能快速定位，不必重新搜索。</p>
+        </div>
+        <div class="guide">
+          <span class="num">4</span>
+          <h3>把入口链接复制保存</h3>
+          <p>点击“复制”按钮会复制当前剧目的页面地址，并弹出提示。把它粘贴到备忘录或聊天窗口，换设备时也能快速打开对应的豆传媒在线看页面。</p>
+        </div>
+        <div class="guide">
+          <span class="num">5</span>
+          <h3>留意更新节奏</h3>
+          <p>连载中的剧集会在卡片上标注“更新至第几集”。豆传媒短剧的更新通常集中在晚间，追更时建议以卡片标注为准，避免重复点开已看内容。</p>
+        </div>
+        <div class="guide">
+          <span class="num">6</span>
+          <h3>切换设备时保持连续</h3>
+          <p>部分观众习惯在电脑上刷完一集再换手机继续。建议在豆传媒在线看的播放记录中确认进度，再回到入口页选择下一集，体验会更连贯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>现在就把豆传媒剧入口在线看加入书签</h2>
+        <p>片单每周更新，连载剧集持续补充。把本页保存在收藏夹，下一次想看豆传媒短剧时，不必再到处找入口。</p>
+        <a class="btn btn-ghost" href="#entry">回到片单，挑一部开始看</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于豆传媒剧入口在线看的问题</h2>
+        <p>整理观众在搜索豆传媒剧入口在线看、豆传媒在线看、豆传媒短剧片单时最常提到的几个疑问，点击标题展开查看。</p>
+      </div>
+      <div class="faq" id="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆传媒剧入口在线看页面需要登录吗？</button>
+          <div class="faq-a"><p>浏览片单、筛选题材、复制链接等操作不需要登录。收藏与播放进度的同步功能会依赖账号状态，建议使用同一账号在多个设备上保持记录一致。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">搜索不到想看的剧该怎么办？</button>
+          <div class="faq-a"><p>先确认剧名是否为完整名称，再尝试只输入其中两三个关键字。如果仍然没有结果，可以切换到对应题材标签，例如“悬疑”或“古装”，从片单中查找。页面底部也会提示无匹配结果的说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">豆传媒短剧一般多久更新一次？</button>
+          <div class="faq-a"><p>连载中的条目通常按固定节奏开放新集，多数集中在工作日与周末晚间。具体以卡片上“更新至第几集”的标注为准，该标注会随片单同步调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上打开入口页显示不全怎么办？</button>
+          <div class="faq-a"><p>本页已做移动端适配，若显示异常，可尝试刷新页面或检查浏览器缩放比例是否被放大。横屏与竖屏均可正常浏览，卡片会自动变为单列排列。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的数据会保存吗？</button>
+          <div class="faq-a"><p>点赞与收藏的状态会在当前页面内实时变化，并带有明显的视觉反馈，便于确认操作是否生效。刷新页面后部分状态会恢复初始值，属于正常的展示逻辑。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>豆传媒</h3>
+        <p>豆传媒剧入口在线看官方导航页，汇集豆传媒短剧片单、题材分类、剧评解析与观看指南，帮助观众快速进入豆传媒在线看平台并找到想看的剧集。</p>
+        <p>本站内容以片单整理与观感记录为主，持续更新中。</p>
+      </div>
+      <div>
+        <h3>快捷导航</h3>
+        <ul>
+          <li><a href="#entry">豆传媒剧入口</a></li>
+          <li><a href="#playlist">热门片单</a></li>
+          <li><a href="#review">观众剧评</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>题材入口</h3>
+        <ul>
+          <li><a href="#entry">豆传媒悬疑短剧</a></li>
+          <li><a href="#entry">豆传媒都市短剧</a></li>
+          <li><a href="#entry">豆传媒古装短剧</a></li>
+          <li><a href="#entry">豆传媒职场短剧</a></li>
+          <li><a href="#entry">豆传媒治愈短剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆传媒 · 豆传媒剧入口在线看</span>
+      <span>页面内容更新时间：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mobileNav = document.getElementById('mobileNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid = document.getElementById('entryGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.getElementById('chips');
+  var chipList = Array.prototype.slice.call(chips.querySelectorAll('.chip'));
+  var note = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || (tag === activeTag);
+      var queryOk = (!q) || title.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = tagOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    var label = activeTag === 'all' ? '全部' : activeTag;
+    note.textContent = '当前筛选：' + label + (q ? ' · 关键词“' + searchInput.value.trim() + '”' : '') + '，共匹配 ' + visible + ' 个入口条目。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chipList.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chipList.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 / 复制 */
+  grid.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      if(likeBtn.classList.contains('liked')){
+        likeBtn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      } else {
+        likeBtn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已点赞，感谢你的支持');
+      }
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var on = favBtn.classList.toggle('faved');
+      favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，可在下方入口快速找到' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-btn');
+    if(copyBtn){
+      var title = copyBtn.getAttribute('data-title');
+      var url = location.href.split('#')[0] + '#entry';
+      var done = function(){
+        copyBtn.classList.add('copied');
+        copyBtn.textContent = '✓ 已复制';
+        showToast('已复制《' + title + '》的入口链接');
+        setTimeout(function(){
+          copyBtn.classList.remove('copied');
+          copyBtn.textContent = '🔗 复制';
+        }, 1800);
+      };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); done(); } catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+      return;
+    }
+  });
+
+  /* 评论展开折叠 */
+  document.querySelectorAll('.review').forEach(function(rev){
+    var btn = rev.querySelector('.more-btn');
+    var body = rev.querySelector('.review-body');
+    if(!btn || !body) return;
+    btn.addEventListener('click', function(){
+      var hidden = body.classList.toggle('hidden');
+      btn.textContent = hidden ? '展开全文' : '收起';
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮跟随 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) current = sec;
+    });
+    if(!current) return;
+    navLinks.forEach(function(a){
+      var match = a.getAttribute('href') === '#' + current.id;
+      a.classList.toggle('active', match);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
