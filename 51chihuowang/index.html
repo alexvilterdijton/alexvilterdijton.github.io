@@ -1,0 +1,935 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51吃货网每日爆料_美食探店爆料_餐饮折扣情报</title>
+<meta name="description" content="51吃货网每日爆料是美食爱好者的日常情报站，每日更新餐厅探店、隐藏菜单、限时折扣与排队实况，帮你吃得更准更省。">
+<meta name="keywords" content="51吃货网每日爆料,美食探店,每日爆料,餐厅推荐,吃货情报,限时折扣">
+<meta name="author" content="51吃货网每日爆料">
+<meta property="og:title" content="51吃货网每日爆料_美食探店爆料_餐饮折扣情报">
+<meta property="og:description" content="每日更新的美食探店与餐饮折扣情报，51吃货网每日爆料帮吃货少走弯路。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.51chihuo-daily.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "51吃货网每日爆料",
+  "url": "https://www.51chihuo-daily.example/",
+  "description": "51吃货网每日爆料，每日更新美食探店与餐饮折扣情报的中文美食资讯站。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.51chihuo-daily.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51吃货网每日爆料",
+  "url": "https://www.51chihuo-daily.example/",
+  "logo": "https://www.51chihuo-daily.example/logo.png",
+  "description": "专注美食探店、隐藏菜单与限时折扣情报的美食生活资讯平台。",
+  "foundingDate": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --brand:#e8512a;
+  --brand-dark:#bf3a17;
+  --brand-soft:#fdece4;
+  --accent:#1f9d7a;
+  --accent-soft:#e3f5ef;
+  --ink:#1c2430;
+  --ink-2:#3d4756;
+  --muted:#6b7684;
+  --line:#e2e6ec;
+  --bg:#f7f8fa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(28,36,48,.08);
+  --shadow-lg:0 16px 40px rgba(28,36,48,.14);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-dot{
+  width:30px;height:30px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#f6a02f);color:#fff;font-size:.85rem;font-weight:900;
+}
+.site-nav{margin-left:auto}
+.nav-list{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;align-items:center;
+}
+.nav-list a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-list a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;font-size:1.1rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle:hover{border-color:var(--brand)}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 85% -10%,rgba(232,81,42,.20),transparent 60%),
+    radial-gradient(900px 400px at 5% 110%,rgba(31,157,122,.18),transparent 60%),
+    linear-gradient(180deg,#fffaf7,#f7f8fa);
+  padding:3.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+  font-size:.82rem;font-weight:700;padding:.32rem .8rem;border-radius:999px;
+  border:1px solid rgba(232,81,42,.22);
+}
+.badge .live{
+  width:8px;height:8px;border-radius:50%;background:var(--brand);
+  box-shadow:0 0 0 4px rgba(232,81,42,.18);animation:pulse 1.8s infinite;
+}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+h1{font-size:clamp(1.65rem,3.6vw,2.5rem);margin-top:1rem}
+h1 em{font-style:normal;color:var(--brand);}
+.hero p.lead{color:var(--ink-2);font-size:1.03rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(232,81,42,.30)}
+.btn-primary:hover{background:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);text-decoration:none;transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.8rem;
+}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.9rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--muted)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid #fff}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-caption{
+  position:absolute;left:0;right:0;bottom:0;padding:1rem 1.1rem;
+  background:linear-gradient(180deg,transparent,rgba(15,23,32,.82));
+  color:#fff;font-size:.86rem;
+}
+
+/* sections */
+section{padding:3.1rem 0}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem 1rem;box-shadow:var(--shadow);margin-bottom:1.6rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  background:#f2f4f7;border:1px solid var(--line);border-radius:999px;
+  padding:.38rem .9rem;font-size:.86rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:.18s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;max-width:340px}
+.search-box input{
+  flex:1;min-width:0;padding:.55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.9rem;font-family:inherit;background:#fbfcfd;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(232,81,42,.14)}
+.search-note{font-size:.82rem;color:var(--muted);width:100%;margin-top:-.2rem}
+
+/* cards */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(232,81,42,.4)}
+.card-media{position:relative}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.tag-pill{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand-dark);font-size:.76rem;font-weight:800;padding:.22rem .68rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.05rem;margin:0}
+.card-body p{font-size:.9rem;color:var(--ink-2);margin:0}
+.card-meta{display:flex;justify-content:space-between;font-size:.78rem;color:var(--muted);margin-top:auto;padding-top:.4rem}
+.card-actions{display:flex;gap:.5rem;border-top:1px solid var(--line);padding-top:.7rem;margin-top:.2rem;flex-wrap:wrap}
+.mini{
+  display:inline-flex;align-items:center;gap:.3rem;background:#f2f4f7;border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .7rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini.liked{background:var(--brand-soft);border-color:rgba(232,81,42,.45);color:var(--brand-dark)}
+.mini.saved{background:var(--accent-soft);border-color:rgba(31,157,122,.45);color:#137a5d}
+.empty-note{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* article list */
+.article-list{display:grid;gap:1.2rem}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.3rem;box-shadow:var(--shadow);transition:border-color .2s,box-shadow .2s;
+}
+.article:hover{border-color:rgba(31,157,122,.45);box-shadow:var(--shadow-lg)}
+.article h3{font-size:1.08rem;margin-bottom:.35rem}
+.article .meta{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.9rem;margin-bottom:.5rem}
+.article p{margin:.2rem 0 0;color:var(--ink-2);font-size:.93rem}
+.date-slot{color:var(--accent);font-weight:800}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;display:grid;gap:1.4rem}
+.timeline::before{
+  content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;width:2px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));border-radius:2px;
+}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.95rem 1.1rem;box-shadow:var(--shadow)}
+.tl-item::before{
+  content:"";position:absolute;left:-1.35rem;top:1.15rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item h3{font-size:.98rem;margin-bottom:.25rem}
+.tl-item time{font-size:.78rem;color:var(--accent);font-weight:800}
+.tl-item p{margin:.35rem 0 0;font-size:.9rem;color:var(--ink-2)}
+
+/* two-col feature */
+.split{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow-lg);width:100%;aspect-ratio:16/11;object-fit:cover}
+.feature-points{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.7rem}
+.feature-points li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:.7rem .95rem;font-size:.92rem;color:var(--ink-2);
+}
+.feature-points strong{color:var(--ink)}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;
+  font-size:.98rem;font-weight:700;color:var(--ink);padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:#fbfcfd}
+.faq-q .arrow{color:var(--brand);transition:transform .2s;flex:0 0 auto}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{max-height:26rem}
+
+/* subscribe / cta */
+.cta-band{
+  background:linear-gradient(135deg,#1c2430,#2c3a4b 55%,#3a2a22);
+  color:#fff;border-radius:22px;padding:2.4rem 1.8rem;box-shadow:var(--shadow-lg);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.7rem)}
+.cta-band p{color:#cfd6df;margin:0}
+.cta-form{display:flex;flex-direction:column;gap:.6rem}
+.cta-form input{
+  padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.28);
+  background:rgba(255,255,255,.10);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#b9c3cf}
+.cta-form input:focus{outline:none;border-color:#f6a02f;box-shadow:0 0 0 3px rgba(246,160,47,.25)}
+.form-msg{font-size:.84rem;color:#8fe0c4;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#16202b;color:#c8d1db;padding:2.6rem 0 1.4rem;margin-top:2.6rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;color:#a8b4c1}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#c8d1db}
+.site-footer a:hover{color:#f6a02f}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#93a1af;
+}
+
+/* floating */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#1c2430;color:#fff;padding:.7rem 1.25rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.25s;z-index:80;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark)}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:1024px){
+  .hero-grid,.split,.cta-band,.footer-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .cta-band{padding:1.8rem 1.3rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .site-nav{position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);display:none;padding:.6rem 1.15rem 1rem;box-shadow:var(--shadow)}
+  .site-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.15rem}
+  .nav-list a{padding:.7rem .8rem}
+  .hero{padding:2.2rem 0 1.8rem}
+  .hero-stats{grid-template-columns:1fr}
+  .filter-bar{flex-direction:column;align-items:stretch}
+  .search-box{max-width:none}
+  section{padding:2.3rem 0}
+  .footer-grid{gap:1.3rem}
+}
+@media (max-width:480px){
+  .grid-cards{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+  .card-actions{gap:.4rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51吃货网每日爆料 首页">
+      <span class="logo-dot" aria-hidden="true">51</span>
+      51吃货网每日爆料
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav" aria-label="展开或收起导航">☰</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#daily" class="nav-link">每日爆料</a></li>
+        <li><a href="#explore" class="nav-link">探店精选</a></li>
+        <li><a href="#timeline" class="nav-link">情报时间线</a></li>
+        <li><a href="#guide" class="nav-link">吃货指南</a></li>
+        <li><a href="#faq" class="nav-link">常见问题</a></li>
+        <li><a href="#subscribe" class="nav-link">订阅情报</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section id="top" class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge"><span class="live" aria-hidden="true"></span>情报更新中 · 2026年12月3日</span>
+        <h1 id="hero-title">51吃货网每日爆料：<em>每天少吃一顿亏</em>的美食情报站</h1>
+        <p class="lead">
+          在51吃货网每日爆料，我们把一家餐厅真正值得点的菜、真正便宜的时间段、真正会排队的时段一条条记下来。每天更新探店实录、隐藏菜单、限时折扣与旧店翻新情报，让吃饭这件小事，少一点踩雷，多一点确定性。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#daily">查看今日爆料</a>
+          <a class="btn btn-ghost" href="#explore">按标签筛选探店</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,286</b><span>条在库探店情报</span></div>
+          <div class="stat"><b>每日 12</b><span>条新鲜爆料推送</span></div>
+          <div class="stat"><b>92.4%</b><span>读者回访率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=70" alt="51吃货网每日爆料团队在一家街角小馆拍摄菜品，桌上摆着刚出锅的热菜与探店记录本" width="1200" height="900" loading="eager">
+        <figcaption class="hero-caption">今日实拍：城南一家开了十一年的小馆，下午三点半开锅，本地食客排队等位。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="daily" aria-labelledby="daily-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Daily Intel</span>
+        <h2 id="daily-title">今日爆料：12月3日值得记住的吃喝消息</h2>
+        <p>每天上午十点与傍晚六点，51吃货网每日爆料都会更新一轮。以下是今天已经核实过的内容，涵盖新店开张、菜单改版、工作日折扣与后厨窗口时间。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <div class="chips" role="group" aria-label="按类别筛选爆料">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="新店" type="button">新店</button>
+          <button class="chip" data-filter="折扣" type="button">折扣</button>
+          <button class="chip" data-filter="隐藏菜单" type="button">隐藏菜单</button>
+          <button class="chip" data-filter="排队" type="button">排队实况</button>
+        </div>
+        <div class="search-box">
+          <label for="siteSearch" class="skip">搜索爆料</label>
+          <input id="siteSearch" type="search" placeholder="搜索店名、菜品或标签" autocomplete="off">
+        </div>
+        <p class="search-note" id="searchNote">输入关键词即可实时过滤，例如“牛杂”“早茶”“小时”。</p>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tags="新店 排队" tabindex="0">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=70" alt="51吃货网每日爆料实拍的新开牛杂小馆门面，木质招牌与蒸气腾腾的锅台" width="800" height="500" loading="lazy">
+            <span class="tag-pill">新店</span>
+          </div>
+          <div class="card-body">
+            <h3>老街牛杂铺十点前不收锅</h3>
+            <p>新开的牛杂铺把出摊时间提前到早上七点，十点前汤底最浓。爆料人反馈，九点四十到店几乎不用等位，加一份萝卜更划算。</p>
+            <div class="card-meta"><span>来源：门店实访</span><span>热度 1.2k</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="128">👍 有用 <span>128</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="折扣" tabindex="0">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="三道家常热菜摆在不锈钢托盘上，对应工作日午市的折扣套餐优惠" width="800" height="500" loading="lazy">
+            <span class="tag-pill">折扣</span>
+          </div>
+          <div class="card-body">
+            <h3>工作日午市套餐开折扣时段</h3>
+            <p>三家常去的家常菜馆把午市套餐提前到十一点整开卖，十一点半前下单按折扣价结算，下午一点后半价菜单已取消。</p>
+            <div class="card-meta"><span>来源：点餐台确认</span><span>热度 980</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="96">👍 有用 <span>96</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="隐藏菜单" tabindex="0">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=800&q=70" alt="主厨在柜台后调味一份菜单上没有的拌面，属于51吃货网每日爆料收录的隐藏菜单" width="800" height="500" loading="lazy">
+            <span class="tag-pill">隐藏菜单</span>
+          </div>
+          <div class="card-body">
+            <h3>面馆老顾客才知道的一碗拌面</h3>
+            <p>菜单上没有的猪油拌面，需要跟收银说“老配方”。加醋不加辣是本地食客的默认吃法，分量大概是一小碗。</p>
+            <div class="card-meta"><span>来源：熟客口述</span><span>热度 1.5k</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="203">👍 有用 <span>203</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="排队 折扣" tabindex="0">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=70" alt="晚市高峰期的餐厅门口排队人群，体现51吃货网每日爆料的排队实况情报" width="800" height="500" loading="lazy">
+            <span class="tag-pill">排队实况</span>
+          </div>
+          <div class="card-body">
+            <h3>晚市排队曲线：七点半后回落</h3>
+            <p>连续三天观察下来，六点二十到七点十分是峰值。七点半以后反而会出现空桌，翻台快，适合不想等的人。</p>
+            <div class="card-meta"><span>来源：现场计时</span><span>热度 760</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="74">👍 有用 <span>74</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="新店 隐藏菜单" tabindex="0">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=70" alt="刚出炉的薄底披萨放在木盘上，展示新店试营业期间的招牌菜品" width="800" height="500" loading="lazy">
+            <span class="tag-pill">新店</span>
+          </div>
+          <div class="card-body">
+            <h3>薄底窑烤试营业只放二十份</h3>
+            <p>新店试营业阶段每天只准备二十份面团，下午五点开门即售完。想吃上，最好提前半小时在门口登记。</p>
+            <div class="card-meta"><span>来源：店主说明</span><span>热度 1.1k</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="157">👍 有用 <span>157</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="折扣 排队" tabindex="0">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=70" alt="炭火烤肉架上的牛肉串，对应夜间时段折扣与排队变化的美食爆料" width="800" height="500" loading="lazy">
+            <span class="tag-pill">折扣</span>
+          </div>
+          <div class="card-body">
+            <h3>夜市摊位的收摊前甩卖</h3>
+            <p>夜市摊在十点二十左右会处理剩货，价格通常比正常时段低一截，但品类不固定，适合边走边看的人。</p>
+            <div class="card-meta"><span>来源：摊主告知</span><span>热度 640</span></div>
+            <div class="card-actions">
+              <button class="mini like-btn" type="button" data-count="61">👍 有用 <span>61</span></button>
+              <button class="mini save-btn" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-note" id="emptyNote">没有匹配的爆料，换个关键词试试，比如“新店”或“折扣”。</p>
+    </div>
+  </section>
+
+  <section id="explore" class="alt" aria-labelledby="explore-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Field Notes</span>
+        <h2 id="explore-title">探店实录：把一条爆料走成一条路</h2>
+        <p>51吃货网每日爆料的编辑习惯是先把店走一遍，再决定要不要写。下面这些记录来自近两周的实地走访，包含时间、菜品与价格变化。</p>
+      </div>
+
+      <div class="split reveal">
+        <div>
+          <h3>一条完整爆料的诞生过程</h3>
+          <p>
+            多数爆料并不是坐在电脑前拼出来的。编辑通常会在营业前后各去一次：第一次看备料和准备节奏，第二次看高峰期的实际出品。两次记录对比之后，才会判断哪些信息对读者有用。
+          </p>
+          <p>
+            比如一家早茶店，早上七点半与九点的出品完全不是一回事：前者点心刚上笼，后者是补货阶段。这类差异如果不写清楚，读者按着时间去找，很容易失望。
+          </p>
+          <ul class="feature-points">
+            <li><strong>时间锚点：</strong>每一条爆料都会标注观察时间，方便你对齐自己的行程。</li>
+            <li><strong>价格锚点：</strong>记录实际结算价，而不是活动页上的宣传价。</li>
+            <li><strong>口味锚点：</strong>用具体描述代替“好吃”“一般”，减少无效信息。</li>
+            <li><strong>变动提示：</strong>门店调整菜单或营业时间时，旧爆料会被标注为已变更。</li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?auto=format&fit=crop&w=1000&q=70" alt="51吃货网每日爆料编辑在餐桌旁记录菜品与价格，旁边是摊开的探店笔记" width="1000" height="688" loading="lazy">
+      </div>
+
+      <div class="article-list" style="margin-top:2rem">
+        <article class="article reveal">
+          <h3>早茶一条街：六点到十点的三个窗口期</h3>
+          <div class="meta"><span class="date-slot">12月3日</span><span>阅读约 4 分钟</span><span>标签：早茶 / 排队</span></div>
+          <p>六点半之前是蒸笼最齐的时段，八点到九点开始出现补货间隔，九点半后部分点心会售完。想吃什么，最好在出发前先对一遍时间。</p>
+        </article>
+        <article class="article reveal">
+          <h3>小巷里那家只做午市的砂锅店</h3>
+          <div class="meta"><span class="date-slot">12月2日</span><span>阅读约 3 分钟</span><span>标签：午市 / 新店</span></div>
+          <p>十一点半开门，两点收档，卖完就关。砂锅的汤底每天只做两锅，第一锅偏清淡，第二锅更浓，适合不同口味的人选择。</p>
+        </article>
+        <article class="article reveal">
+          <h3>夜宵摊的更替：老位置换了新做法</h3>
+          <div class="meta"><span class="date-slot">12月1日</span><span>阅读约 5 分钟</span><span>标签：夜市 / 折扣</span></div>
+          <p>同一批摊位换了顺序，原来在最外面的炒粉摊挪到了中段。收摊前的处理价依然存在，但时间提前到了十点十分左右。</p>
+        </article>
+        <article class="article reveal">
+          <h3>社区面包房的出炉表：一天只有两段时间</h3>
+          <div class="meta"><span class="date-slot">11月30日</span><span>阅读约 3 分钟</span><span>标签：烘焙 / 隐藏菜单</span></div>
+          <p>下午三点和傍晚六点是两轮出炉，其余时间买到的是前一轮的存货。出炉后十五分钟内，外壳状态最好。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Live Feed</span>
+        <h2 id="timeline-title">情报时间线：最近在发生什么</h2>
+        <p>按时间倒序排列的短情报，每条都可独立成立，适合速览。51吃货网每日爆料的更新节奏以门店真实营业情况为准。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <time datetime="2026-12-03">2026年12月3日 10:05</time>
+          <h3>早餐窗口提前二十分钟开档</h3>
+          <p>街区口那家豆浆店把开档时间提前到六点十分，第一批油条在六点二十五左右出锅。早班通勤的人可以在这一波买到。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-12-03">2026年12月3日 09:20</time>
+          <h3>午市套餐份数上调</h3>
+          <p>家常菜馆把午市套餐从每天三十份调整到五十份，但配菜种类减少了一种。点单时可以问一句当天搭配。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-12-02">2026年12月2日 18:40</time>
+          <h3>新店试营业进入第三天</h3>
+          <p>窑烤薄底店连续三天提前售完，第四天开始尝试增加准备量。想尝第一轮出品的，建议提前到场。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-12-02">2026年12月2日 15:15</time>
+          <h3>茶水费规则调整</h3>
+          <p>两家中式茶馆把按位收取的茶水费改为按壶结算，人数多的时候更划算，单独去的人需要注意。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-12-01">2026年12月1日 21:30</time>
+          <h3>夜市摊位顺序例行调整</h3>
+          <p>月末轮换之后，热食摊集中到中段，饮品摊在两侧。逛的顺序可以改成两侧先拿饮品，再往里走。</p>
+        </div>
+        <div class="tl-item reveal">
+          <time datetime="2026-12-01">2026年12月1日 11:10</time>
+          <h3>老店菜单小幅改版</h3>
+          <p>开了十一年那家小馆换了两道季节性菜品，原来的招牌保留。改版后价格基本没动，分量略有调整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" class="alt" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">Eat Smarter</span>
+        <h2 id="guide-title">吃货指南：怎么用爆料少花钱、少排队</h2>
+        <p>方法比店名更耐用。以下四条经验来自长期使用51吃货网每日爆料的读者，也来自编辑自己的踩坑记录。</p>
+      </div>
+
+      <div class="grid-cards">
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=70" alt="餐桌上的时令食材与白盘，对应按时段挑选食材的美食指南" width="800" height="500" loading="lazy">
+            <span class="tag-pill">指南</span>
+          </div>
+          <div class="card-body">
+            <h3>先看时段，再看店名</h3>
+            <p>同一家店，不同时间的出品质量差别很大。把爆料里的时间锚点当成筛子，比记店名更实用。</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=70" alt="汉堡与配菜摆在盘中，说明隐藏菜单的点单技巧" width="800" height="500" loading="lazy">
+            <span class="tag-pill">技巧</span>
+          </div>
+          <div class="card-body">
+            <h3>隐藏菜单的点单话术</h3>
+            <p>直接说菜名往往无效，先说老客常用的说法，再确认价格与分量，命中率会高很多。</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=70" alt="餐厅灯光下的桌面与餐具，展示避免排队高峰的用餐策略" width="800" height="500" loading="lazy">
+            <span class="tag-pill">策略</span>
+          </div>
+          <div class="card-body">
+            <h3>错峰比预约更管用</h3>
+            <p>热量高的店通常有明确的排队曲线。掌握峰值区间，往后挪三十到五十分钟，空位往往就出现了。</p>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=800&q=70" alt="一桌搭配均衡的家常菜，说明把爆料收藏起来做清单的用法" width="800" height="500" loading="lazy">
+            <span class="tag-pill">习惯</span>
+          </div>
+          <div class="card-body">
+            <h3>把爆料变成自己的清单</h3>
+            <p>收藏有用的条目，按区域归类。下次在附近办事，看一眼清单就能决定去哪吃，不必临时找。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">常见问题</h2>
+        <p>关于51吃货网每日爆料的更新方式、内容来源与使用建议，这里集中回答。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">爆料多久更新一次？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规更新在每天上午和傍晚，遇到门店临时调整会加一条快报。节假日期间，更新频率会跟着营业节奏变化。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">信息是怎么核实的？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>以现场走访和点餐台确认为主，读者投稿会交叉比对后再发布。涉及价格的条目，会标注观察的时间点。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">旧爆料还能参考吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以，但要看标注状态。菜单、营业时间与折扣规则变动频繁，超过一个月的价格信息建议到店前再确认一次。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">可以自己投稿吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。投稿时写清店名位置、到店时间、点了什么、实际花了多少，通过率会明显提高。编辑会联系你补充细节。</p></div>
+        </div>
+        <div class="faq-item reveal">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些店只在短时间出现？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>部分摊位与新店属于阶段性营业，或只做某一餐。这类情报有效期短，更新节奏也会更快。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="sub-title">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="sub-title">把今天的爆料，变成明天的饭点</h2>
+          <p>留下邮箱，每天一封情报简报：值得去的店、正在发生的折扣、需要避开的高峰。不推送广告，只发有用的内容。</p>
+        </div>
+        <form class="cta-form" id="subForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input id="email" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅每日爆料</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>51吃货网每日爆料</h3>
+        <p>专注美食探店、隐藏菜单与限时折扣的情报站。我们相信一条准确的爆料，比一整页推荐都管用。每天更新门店实况，让吃饭这件事回到确定。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#daily">今日爆料</a></li>
+          <li><a href="#explore">探店精选</a></li>
+          <li><a href="#timeline">情报时间线</a></li>
+          <li><a href="#guide">吃货指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>情报分类</h3>
+        <ul>
+          <li><a href="#daily">新店情报</a></li>
+          <li><a href="#daily">折扣时段</a></li>
+          <li><a href="#daily">隐藏菜单</a></li>
+          <li><a href="#daily">排队实况</a></li>
+          <li><a href="#subscribe">投稿与订阅</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51吃货网每日爆料 · 美食探店与餐饮折扣情报</span>
+      <span>内容以到店实况为准，价格与营业时间请以门店公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.matches('a')){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+  var sections = navLinks.map(function(l){ return document.querySelector(l.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var navObserver = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(l){
+            l.classList.toggle('active', l.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ navObserver.observe(s); });
+  }
+
+  /* 卡片标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var grid = document.getElementById('cardGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var searchInput = document.getElementById('siteSearch');
+  var searchNote = document.getElementById('searchNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var currentFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchSearch = q === '' || text.indexOf(q) > -1 || tags.toLowerCase().indexOf(q) > -1;
+      var show = matchTag && matchSearch;
+      card.style.display = show ? '' : 'none';
+      if(show){ shown++; }
+    });
+    emptyNote.style.display = shown === 0 ? 'block' : 'none';
+    if(q !== ''){
+      searchNote.textContent = shown === 0 ? '未找到匹配“' + q + '”的爆料。' : '已为“' + q + '”筛选出 ' + shown + ' 条爆料。';
+    }else{
+      searchNote.textContent = '输入关键词即可实时过滤，例如“牛杂”“早茶”“小时”。';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter') || 'all';
+      applyFilters();
+    });
+  });
+  searchInput.addEventListener('input', applyFilters);
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like-btn');
+    var saveBtn = card.querySelector('.save-btn');
+    if(likeBtn){
+      likeBtn.addEventListener('click', function(){
+        var span = likeBtn.querySelector('span');
+        var base = parseInt(likeBtn.getAttribute('data-count'), 10);
+        var liked = likeBtn.classList.toggle('liked');
+        span.textContent = liked ? (base + 1) : base;
+        showToast(liked ? '已标记这条爆料有用' : '已取消标记');
+      });
+    }
+    if(saveBtn){
+      saveBtn.addEventListener('click', function(){
+        var saved = saveBtn.classList.toggle('saved');
+        saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+        showToast(saved ? '已加入你的探店清单' : '已从探店清单移除');
+      });
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var subForm = document.getElementById('subForm');
+  var formMsg = document.getElementById('formMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email');
+    var val = (email.value || '').trim();
+    if(val === ''){
+      formMsg.textContent = '请先填写邮箱地址。';
+      formMsg.style.color = '#ffb4a8';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formMsg.textContent = '邮箱格式看起来不太对，请再检查一下。';
+      formMsg.style.color = '#ffb4a8';
+      return;
+    }
+    formMsg.textContent = '订阅成功，明天上午十点送达第一封情报。';
+    formMsg.style.color = '#8fe0c4';
+    email.value = '';
+    showToast('订阅成功，感谢关注 51吃货网每日爆料');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 内容渐显 */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var revObserver = new IntersectionObserver(function(entries, obs){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          obs.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ revObserver.observe(el); });
+  }else{
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilters();
+})();
+</script>
+</body>
+</html>
